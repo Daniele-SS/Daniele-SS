@@ -83,12 +83,4 @@
 <img width="300" alt="cat computer" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTRvMzFjdXhjYWk5c213aDNrNWo3OGRzZGJjaGx4emozdTUydDRobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/maNB0qAiRVAty/giphy.gif">
 </div>
 
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daniele-SS/Daniele-SS/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daniele-SS/Daniele-SS/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Daniele-SS/Daniele-SS/output/github-contribution-grid-snake.svg">
-</picture>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:A855F7,100:22D3EE&height=120&section=footer">
