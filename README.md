@@ -14,8 +14,6 @@
 
 ## 👩‍💻 Sobre mim
 
-<img align="right" width="300" alt="cat computer" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTRvMzFjdXhjYWk5c213aDNrNWo3OGRzZGJjaGx4emozdTUydDRobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/maNB0qAiRVAty/giphy.gif">
-
 - ⚙️ Desenvolvedora com foco em **back-end**: APIs REST, banco de dados e regras de negócio
 - 🎓 **Técnica em Desenvolvimento de Sistemas** — SENAI
 - 📊 Venho da operação em tempo real: acompanhava KPIs e tráfego, hoje construo os sistemas por trás deles
@@ -75,6 +73,9 @@
 <img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Ferramentas">
 
 </div>
+
+
+<img align="center" width="300" alt="cat computer" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTRvMzFjdXhjYWk5c213aDNrNWo3OGRzZGJjaGx4emozdTUydDRobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/maNB0qAiRVAty/giphy.gif">
 
 ---
 
