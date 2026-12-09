@@ -74,8 +74,14 @@
 
 </div>
 
+---
 
-<img align="center" width="300" alt="cat computer" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTRvMzFjdXhjYWk5c213aDNrNWo3OGRzZGJjaGx4emozdTUydDRobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/maNB0qAiRVAty/giphy.gif">
+<br>
+
+<!-- GATINHO -->
+<div align="center">
+<img width="300" alt="cat computer" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTRvMzFjdXhjYWk5c213aDNrNWo3OGRzZGJjaGx4emozdTUydDRobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/maNB0qAiRVAty/giphy.gif">
+</div>
 
 ---
 
