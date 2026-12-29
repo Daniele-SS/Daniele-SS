@@ -32,7 +32,7 @@
       <h3 align="center">🛡️ <a href="https://github.com/Daniele-SS/NEXUS.git">AVALON</a></h3>
       <p align="center"><sub>TCC · Equipe Nexus</sub></p>
       <p>Plataforma web e mobile de gestão de colaboradores e conformidade, com pesquisas e fatores psicossociais.</p>
-      <p><b>Meu papel:</b> app mobile, plano de testes e acessibilidade (TalkBack, alto contraste e tema escuro).</p>
+      <p><b>Meu papel:</b> PO e líder da equipe, app mobile, plano de testes e acessibilidade (TalkBack, alto contraste e tema escuro).</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
